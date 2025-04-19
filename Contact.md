@@ -1,4 +1,4 @@
-Contato
+4. Contato
 
 A página de Contato oferece aos visitantes maneiras fáceis de se conectarem com Alice.
 
