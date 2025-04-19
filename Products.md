@@ -1,4 +1,4 @@
-5. Products
+4. Products
 
 A página de Produtos apresenta as peças feitas à mão por Alice. Aqui é importante ter uma exibição visual bonita e detalhada de cada peça.
 
