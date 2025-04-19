@@ -1,4 +1,5 @@
 1. Homepage
+
 A Homepage é a primeira página que os visitantes veem, portanto, deve ser atraente e transmitir a essência do projeto de forma clara e emocional.
 
 Cabeçalho:
