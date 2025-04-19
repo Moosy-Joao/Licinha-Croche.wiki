@@ -1,4 +1,4 @@
-2. Sobre
+2. About
 
 A página "Sobre" é onde você compartilha a história de Alice e o que faz o projeto único.
 
