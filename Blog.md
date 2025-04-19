@@ -1,4 +1,5 @@
 3. Blog
+
 O Blog é uma área de conteúdo onde você pode aprofundar a história das peças e o processo criativo, além de engajar os visitantes com novidades e atualizações.
 
 Histórias das Peças:
